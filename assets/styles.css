@@ -309,3 +309,24 @@ section.tight-top { padding-top: 0; }
   .season-arrow-down { display: block; width: 24px; height: 40px; flex-basis: 100%; margin: 4px 0; }
   .ph-seasons { margin-left: 0; }
 }
+
+/* Associations */
+.assoc { max-width: 900px; margin: 24px auto 0; background: var(--panel); border: 1px solid var(--line); border-radius: 22px; padding: 34px; box-shadow: var(--shadow); }
+.assoc .name { font-weight: 700; color: var(--brand); }
+.assoc h3 { margin: 6px 0 8px; font-size: 1.5rem; letter-spacing: -0.02em; }
+.assoc-head { display: flex; gap: 24px; align-items: flex-end; justify-content: space-between; }
+.assoc-head p { color: var(--muted); margin: 0; max-width: 560px; }
+.assoc-head .btn { flex-shrink: 0; }
+.tiers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 26px 0 4px; }
+.tier { border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 2px; }
+.tier-name { font-weight: 700; }
+.tier strong { font-size: 2rem; letter-spacing: -0.03em; line-height: 1.15; margin-top: 4px; }
+.tier .per, .tier .each { color: var(--muted); font-size: 0.88rem; }
+.tier .teams { font-weight: 600; margin-top: 8px; }
+.assoc-ticks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 24px; margin: 22px 0 0; }
+@media (max-width: 760px) {
+  .assoc { padding: 24px; }
+  .assoc-head { flex-direction: column; align-items: stretch; }
+  .tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .assoc-ticks { grid-template-columns: 1fr; }
+}
