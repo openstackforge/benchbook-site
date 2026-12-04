@@ -1,3 +1,12 @@
+/* Plus Jakarta Sans (SIL Open Font License 1.1), self-hosted: one variable font, Latin, weights 200–800. */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url(/assets/fonts/plus-jakarta-sans-latin.woff2) format('woff2');
+}
+
 /* Bench Book marketing site. Colours and type match the app: rink navy, electric blue to ice cyan, goal-light red. */
 :root {
   --bg: #f4f6fb;

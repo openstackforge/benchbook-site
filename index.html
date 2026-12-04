@@ -3,28 +3,38 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Bench Book · The hockey coaching app for your whole staff</title>
-  <meta name="description" content="Game rosters, a digital hockey board, practice plans and player progress reports, shared with your coaching staff and ready to print for the rink. Free 30-day trial, then $5 CAD a month. Season plans for associations." />
+  <title>Bench Book · Hockey coaching app for drills, practices &amp; lineups</title>
+  <meta name="description" content="The hockey coaching app for minor hockey: a drill board, practice plans, game lineups and player progress reports, shared with your staff. Free 30-day trial." />
   <link rel="canonical" href="https://benchbook.ca/" />
   <meta name="theme-color" content="#0b1324" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Bench Book" />
-  <meta property="og:title" content="Bench Book · Run your whole season from the bench" />
+  <meta property="og:title" content="Bench Book · The hockey coaching app for your whole staff" />
   <meta property="og:description" content="Game rosters, a digital hockey board, practice plans and progress reports, shared with your coaching staff and ready to print." />
   <meta property="og:url" content="https://benchbook.ca/" />
   <meta property="og:image" content="https://benchbook.ca/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Bench Book, the hockey coaching app: game rosters, hockey board, practice plans and progress reports" />
+  <meta property="og:locale" content="en_CA" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/styles.css" />
   <script src="/assets/theme-init.js"></script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bench Book","applicationCategory":"SportsApplication","operatingSystem":"Web, iOS, Android, Windows, macOS",
-   "url":"https://benchbook.ca/","description":"Hockey coaching app: game rosters, digital hockey board, practice plans and player progress reports for your coaching staff.",
-   "offers":[{"@type":"Offer","price":"5","priceCurrency":"CAD","name":"Bench Book (monthly)"},{"@type":"Offer","price":"57","priceCurrency":"CAD","name":"Bench Book (yearly)"},{"@type":"Offer","price":"20","priceCurrency":"CAD","name":"AI add-on (per team, monthly)"},{"@type":"Offer","price":"399","priceCurrency":"CAD","name":"Association, up to 10 teams (per season)"},{"@type":"Offer","price":"799","priceCurrency":"CAD","name":"Association, up to 25 teams (per season)"},{"@type":"Offer","price":"1399","priceCurrency":"CAD","name":"Association, up to 50 teams (per season)"},{"@type":"Offer","price":"1999","priceCurrency":"CAD","name":"Association, 51+ teams (per season)"}]}
+  {"@context":"https://schema.org","@graph":[
+   {"@type":"Organization","@id":"https://benchbook.ca/#org","name":"Bench Book","url":"https://benchbook.ca/","logo":"https://benchbook.ca/assets/icons/icon-512.png","email":"hello@benchbook.ca","areaServed":"CA"},
+   {"@type":"WebSite","@id":"https://benchbook.ca/#website","name":"Bench Book","url":"https://benchbook.ca/","inLanguage":"en-CA","publisher":{"@id":"https://benchbook.ca/#org"}},
+   {"@type":"SoftwareApplication","name":"Bench Book","applicationCategory":"SportsApplication","applicationSubCategory":"Hockey coaching","operatingSystem":"Web, iOS, Android, Windows, macOS",
+    "url":"https://benchbook.ca/","installUrl":"https://app.benchbook.ca/","inLanguage":"en-CA","publisher":{"@id":"https://benchbook.ca/#org"},
+    "description":"Hockey coaching app for minor hockey coaches: game rosters and line combinations, a digital hockey board for drills, practice plans, player progress reports, season schedule, team polls and staff sharing.",
+    "image":"https://benchbook.ca/assets/og.png",
+    "screenshot":["https://benchbook.ca/assets/img/lineup.webp","https://benchbook.ca/assets/img/board.webp","https://benchbook.ca/assets/img/practice.webp","https://benchbook.ca/assets/img/report.webp","https://benchbook.ca/assets/img/schedule.webp"],
+    "featureList":["Game rosters with forward lines, defence pairs, power play and penalty kill","Digital hockey board for drawing drills and plays","Practice plans with drill diagrams, importable from CoachThem and IHS","Player progress reports","Season schedule and results","Team polls for players and families","Shared with assistant coaches, managers and view-only staff","Printable bench sheets and practice plans","Season plans for minor hockey associations"],
+    "offers":[{"@type":"Offer","price":"5","priceCurrency":"CAD","name":"Bench Book (monthly)","url":"https://benchbook.ca/#pricing","availability":"https://schema.org/InStock"},{"@type":"Offer","price":"57","priceCurrency":"CAD","name":"Bench Book (yearly)","url":"https://benchbook.ca/#pricing","availability":"https://schema.org/InStock"},{"@type":"Offer","price":"20","priceCurrency":"CAD","name":"AI add-on (per team, monthly)"},{"@type":"Offer","price":"399","priceCurrency":"CAD","name":"Association, up to 10 teams (per season)"},{"@type":"Offer","price":"799","priceCurrency":"CAD","name":"Association, up to 25 teams (per season)"},{"@type":"Offer","price":"1399","priceCurrency":"CAD","name":"Association, up to 50 teams (per season)"},{"@type":"Offer","price":"1999","priceCurrency":"CAD","name":"Association, 51+ teams (per season)"}]}
+  ]}
   </script>
 </head>
 <body>
@@ -65,7 +75,7 @@
         <div class="hero-copy">
           <span class="eyebrow"><span class="dot"></span> Built for minor hockey coaches</span>
           <h1>Run your whole season <span class="grad-text">from the bench.</span></h1>
-          <p class="lede">Game rosters, a digital hockey board, practice plans and player progress reports in one place. Shared with your coaching staff and ready to print for the rink.</p>
+          <p class="lede">Bench Book is the hockey coaching app for game rosters, a digital drill board, practice plans and player progress reports, all in one place. Shared with your coaching staff and ready to print for the rink.</p>
           <div class="hero-cta">
             <a class="btn lg primary" href="https://app.benchbook.ca/">Start your free trial</a>
             <a class="btn lg ghost-dark" href="#features">See how it works</a>
@@ -75,8 +85,8 @@
         <div class="hero-shot">
           <div class="frame">
             <div class="frame-bar"><i></i><i></i><i></i><span>app.benchbook.ca</span></div>
-            <img class="only-light" src="/assets/img/lineup.webp" width="1600" height="1000" alt="Bench Book game roster: three forward lines, three defence pairs and goalies arranged for a game against the Riverside Rockets" fetchpriority="high" />
-            <img class="only-dark" src="/assets/img/lineup-dark.webp" width="1600" height="1000" alt="" />
+            <img class="only-light" src="/assets/img/lineup.webp" srcset="/assets/img/lineup-800.webp 800w, /assets/img/lineup-1200.webp 1200w, /assets/img/lineup.webp 1600w" sizes="(max-width: 1130px) calc(100vw - 50px), 1080px" width="1600" height="1000" alt="Bench Book game roster: three forward lines, three defence pairs and goalies arranged for a game against the Riverside Rockets" fetchpriority="high" />
+            <img class="only-dark" src="/assets/img/lineup-dark.webp" srcset="/assets/img/lineup-dark-800.webp 800w, /assets/img/lineup-dark-1200.webp 1200w, /assets/img/lineup-dark.webp 1600w" sizes="(max-width: 1130px) calc(100vw - 50px), 1080px" width="1600" height="1000" loading="lazy" alt="" />
           </div>
           <div class="float-chip chip-a"><span class="ic">🏒</span><span>Drag players into lines<small>Power play and penalty kill too</small></span></div>
           <div class="float-chip chip-b"><span class="ic">🖨️</span><span>Print the bench sheet<small>One tap before puck drop</small></span></div>
@@ -116,8 +126,8 @@
           <div class="feature-shot">
             <div class="frame light-frame">
               <div class="frame-bar"><i></i><i></i><i></i><span>Hockey board</span></div>
-              <img class="only-light" src="/assets/img/board.webp" width="1600" height="730" loading="lazy" alt="Bench Book hockey board showing a D-to-D breakout drill drawn on a full rink, with folder, tags and coaching notes" />
-              <img class="only-dark" src="/assets/img/board-dark.webp" width="1600" height="730" loading="lazy" alt="" />
+              <img class="only-light" src="/assets/img/board.webp" srcset="/assets/img/board-800.webp 800w, /assets/img/board-1200.webp 1200w, /assets/img/board.webp 1600w" sizes="(max-width: 900px) calc(100vw - 50px), 620px" width="1600" height="730" loading="lazy" alt="Bench Book hockey board showing a D-to-D breakout drill drawn on a full rink, with folder, tags and coaching notes" />
+              <img class="only-dark" src="/assets/img/board-dark.webp" srcset="/assets/img/board-dark-800.webp 800w, /assets/img/board-dark-1200.webp 1200w, /assets/img/board-dark.webp 1600w" sizes="(max-width: 900px) calc(100vw - 50px), 620px" width="1600" height="730" loading="lazy" alt="" />
             </div>
           </div>
         </div>
@@ -137,7 +147,7 @@
           <div class="feature-shot">
             <div class="frame light-frame">
               <div class="frame-bar"><i></i><i></i><i></i><span>Practice plan</span></div>
-              <img src="/assets/img/practice.webp" width="1600" height="1000" loading="lazy" alt="Bench Book practice plan: a 60-minute practice timeline with warm-up, skills, breakout drills and a small-area game" />
+              <img src="/assets/img/practice.webp" srcset="/assets/img/practice-800.webp 800w, /assets/img/practice-1200.webp 1200w, /assets/img/practice.webp 1600w" sizes="(max-width: 900px) calc(100vw - 50px), 620px" width="1600" height="1000" loading="lazy" alt="Bench Book practice plan: a 60-minute practice timeline with warm-up, skills, breakout drills and a small-area game" />
             </div>
           </div>
         </div>
@@ -156,7 +166,7 @@
           <div class="feature-shot">
             <div class="frame light-frame">
               <div class="frame-bar"><i></i><i></i><i></i><span>Progress report</span></div>
-              <img src="/assets/img/report.webp" width="1600" height="730" loading="lazy" alt="Bench Book mid-season progress report with skill ratings, improvement since the last report, strengths and goals" />
+              <img src="/assets/img/report.webp" srcset="/assets/img/report-800.webp 800w, /assets/img/report-1200.webp 1200w, /assets/img/report.webp 1600w" sizes="(max-width: 900px) calc(100vw - 50px), 620px" width="1600" height="730" loading="lazy" alt="Bench Book mid-season progress report with skill ratings, improvement since the last report, strengths and goals" />
             </div>
           </div>
         </div>
@@ -175,7 +185,7 @@
           <div class="feature-shot">
             <div class="frame light-frame">
               <div class="frame-bar"><i></i><i></i><i></i><span>Season schedule</span></div>
-              <img src="/assets/img/schedule.webp" width="1600" height="730" loading="lazy" alt="Bench Book season schedule listing games, practices and a tournament, with results and linked game rosters and practice plans" />
+              <img src="/assets/img/schedule.webp" srcset="/assets/img/schedule-800.webp 800w, /assets/img/schedule-1200.webp 1200w, /assets/img/schedule.webp 1600w" sizes="(max-width: 900px) calc(100vw - 50px), 620px" width="1600" height="730" loading="lazy" alt="Bench Book season schedule listing games, practices and a tournament, with results and linked game rosters and practice plans" />
             </div>
           </div>
         </div>
@@ -416,7 +426,7 @@
           <h2>Questions coaches ask</h2>
         </div>
         <div class="faq">
-          <details><summary>How much does Bench Book cost?</summary><p>Every new account gets a free 30-day trial with no card needed. After that it's $5 CAD a month, or $57 CAD a year (save 5%). The head coach's subscription covers every team they run, and assistant coaches and view-only staff never pay. The AI add-on is optional, at $20 CAD a month per team.</p></details>
+          <details><summary>How much does Bench Book cost?</summary><p>Every new account gets a free 30-day trial with no card needed: it starts when you confirm your email. After that it's $5 CAD a month, or $57 CAD a year (save 5%). The head coach's subscription covers every team they run, and assistant coaches and view-only staff never pay. The AI add-on is optional, at $20 CAD a month per team.</p></details>
           <details><summary>Do you have pricing for associations?</summary><p>Yes. A minor hockey association or club pays once per season (September to August) and every team in it is covered, so head coaches and their staff don't pay: $399 CAD for up to 10 teams, $799 for up to 25, $1,399 for up to 50, and $1,999 for 51 or more. Associations get their own dashboard to add teams, invite head coaches by email, and see every player and progress report across their teams and seasons. Start with a free 30-day trial.</p></details>
           <details><summary>What happens when my trial ends?</summary><p>Your teams become read-only until you subscribe. Nothing is deleted: you can still view, print and export everything, and you pick up right where you left off the moment you subscribe.</p></details>
           <details><summary>Can I bring my practice plans from CoachThem or IHS?</summary><p>Yes. Print or download the plan as a PDF from CoachThem or IHS (Ice Hockey Systems) and upload it on the Practice plans page. Bench Book builds the practice plan and adds each drill, with its diagram, description and coaching points, to your hockey board library in its own folder. Import the same plan twice and the drills aren't duplicated. The file is read on your device; it isn't sent anywhere. IHS plans don't include drill times, so Bench Book suggests a length for each drill that you can change.</p></details>

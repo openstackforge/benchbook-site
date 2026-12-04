@@ -11,7 +11,8 @@ Plain HTML and CSS with no build step, so it's fast and cheap to host. It uses t
 | `404.html` | Not-found page |
 | `assets/styles.css` | All styles, with light and dark colour tokens at the top |
 | `assets/site.js` | Theme toggle, mobile menu and scroll reveal |
-| `assets/img/` | Product screenshots (WebP), taken from the app with a fictional demo team |
+| `assets/img/` | Product screenshots (WebP), taken from the app with a fictional demo team, each also at 800 and 1200 px wide (`-800`, `-1200`) for phones |
+| `assets/fonts/` | Plus Jakarta Sans, self-hosted (one variable font file, SIL Open Font License) so the page doesn't wait on Google Fonts |
 | `assets/og.png` | 1200×630 image shown when the site is shared on social media or in messages |
 
 ## Preview locally
@@ -33,5 +34,6 @@ Every push to `main` redeploys the site.
 ## Editing
 
 - **Copy:** edit `index.html` directly. Prices appear in the AI section, the pricing cards, the FAQ and the JSON-LD block in `<head>`.
-- **Screenshots:** replace the files in `assets/img/` with images of the same name, 1600px wide.
+- **Screenshots:** replace the files in `assets/img/` with images of the same name, 1600px wide, and regenerate the `-800` and `-1200` copies (the page picks the right size per screen).
+- **SEO:** the title, description and JSON-LD block in `index.html`'s `<head>` are what search engines show. Update `<lastmod>` in `sitemap.xml` when a page changes.
 - **Contact email:** `hello@benchbook.ca` is used in the footer and on the privacy page.
