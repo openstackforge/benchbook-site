@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hockey Lineup Builder: Lines, D Pairs & Bench Sheets · Bench Book</title>
+  <meta name="description" content="Build hockey lineups by drag and drop: forward lines, D pairs, goalies, power play and penalty kill. Linked to your schedule and printed as a clean bench sheet." />
+  <link rel="canonical" href="https://benchbook.ca/hockey-lineup-builder.html" />
+  <meta name="theme-color" content="#0b1324" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bench Book" />
+  <meta property="og:title" content="Hockey lineup builder · Bench Book" />
+  <meta property="og:description" content="Build hockey lineups by drag and drop: forward lines, D pairs, goalies, power play and penalty kill. Linked to your schedule and printed as a clean bench sheet." />
+  <meta property="og:url" content="https://benchbook.ca/hockey-lineup-builder.html" />
+  <meta property="og:image" content="https://benchbook.ca/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Bench Book, the hockey coaching app: game rosters, hockey board, practice plans and progress reports" />
+  <meta property="og:locale" content="en_CA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script src="/assets/theme-init.js"></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many lines can I set up?", "acceptedAnswer": {"@type": "Answer", "text": "Two to four forward lines and two to four defence pairs, plus goalies, extras, and power-play and penalty-kill units. Players not dressed are listed on the printout."}}, {"@type": "Question", "name": "Does it work on a tablet or phone at the rink?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Drag players into place on a laptop, or tap a player and then a slot on a tablet or phone. Bench Book keeps working if the rink Wi-Fi drops and syncs when you’re back online."}}, {"@type": "Question", "name": "Can I reuse a lineup for the next game?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Duplicate a game roster onto the next game and change only what’s different."}}, {"@type": "Question", "name": "Does it know my schedule?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A new game roster asks which game it’s for and fills in the opponent, date, time, rink and home or away. If the game moves, the roster follows it. You can also follow your league’s calendar link (any webcal or .ics link, like GameSheet’s), so games come in and stay up to date on their own."}}, {"@type": "Question", "name": "What about affiliate players?", "acceptedAnswer": {"@type": "Answer", "text": "Mark a player as an affiliate (AP) and they’re listed separately on the roster. You can dress them in a game roster, and they’re marked AP on the printout."}}, {"@type": "Question", "name": "Can AI suggest my lines?", "acceptedAnswer": {"@type": "Answer", "text": "With the optional AI add-on, Bench Book suggests balanced lines from your players’ skills and follows your instructions, like keeping a pair together or splitting your top scorers. You always make the final call."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "A free 30-day trial with no card needed, then $5 CAD a month or $57 CAD a year, covering every team you run and your whole coaching staff."}}]}, {"@type": "WebPage", "@id": "https://benchbook.ca/hockey-lineup-builder.html", "url": "https://benchbook.ca/hockey-lineup-builder.html", "name": "Hockey lineup builder · Bench Book", "description": "Build hockey lineups by drag and drop: forward lines, D pairs, goalies, power play and penalty kill. Linked to your schedule and printed as a clean bench sheet.", "inLanguage": "en-CA", "isPartOf": {"@id": "https://benchbook.ca/#website"}, "about": {"@id": "https://benchbook.ca/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Bench Book", "item": "https://benchbook.ca/"}, {"@type": "ListItem", "position": 2, "name": "Lineup builder", "item": "https://benchbook.ca/hockey-lineup-builder.html"}]}]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/" aria-label="Bench Book home">
+        <img src="/assets/logo-mark.svg" alt="" width="36" height="36" />
+        <span class="wordmark">Bench<b>Book</b></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="/#features">Features</a>
+        <a href="/hockey-practice-planner.html">Practice planner</a>
+        <a href="/hockey-lineup-builder.html" aria-current="page">Lineup builder</a>
+        <a href="/associations.html">Associations</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/#faq">FAQ</a>
+      </nav>
+      <div class="header-cta">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch colour theme">
+          <svg class="theme-icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="theme-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <a class="btn sm signin" href="https://app.benchbook.ca/">Sign in</a>
+        <a class="btn sm primary" href="https://app.benchbook.ca/">Start free trial</a>
+        <button class="icon-btn menu-btn" type="button" data-menu aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero sub">
+      <div class="wrap">
+        <div class="hero-copy">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Bench Book</a> <span aria-hidden="true">›</span> <span aria-current="page">Lineup builder</span></nav>
+          <span class="eyebrow"><span class="dot"></span> Hockey lineup builder</span>
+          <h1>Your lines, set before <span class="grad-text">puck drop.</span></h1>
+          <p class="lede">Drag players into forward lines, defence pairs, goalies and special teams, check who’s not dressed, and print a clean bench sheet. Your assistant coaches see the lineup the moment you save it.</p>
+          <div class="hero-cta">
+            <a class="btn lg primary" href="https://app.benchbook.ca/">Start your free trial</a>
+            <a class="btn lg ghost-dark" href="/#pricing">See pricing</a>
+          </div>
+          <p class="hero-note">Free for 30 days, no card needed · Your whole coaching staff included · Phone, tablet or laptop</p>
+        </div>
+        <div class="hero-shot">
+          <div class="frame light-frame">
+              <div class="frame-bar"><i></i><i></i><i></i><span>Game roster</span></div>
+              <img class="only-light" src="/assets/img/lineup.webp" srcset="/assets/img/lineup-800.webp 800w, /assets/img/lineup-1200.webp 1200w, /assets/img/lineup.webp 1600w" sizes="(max-width: 1130px) calc(100vw - 50px), 1080px" width="1600" height="1000" fetchpriority="high" alt="Bench Book hockey lineup builder: three forward lines, three defence pairs and goalies for a game against the Riverside Rockets" />
+              <img class="only-dark" src="/assets/img/lineup-dark.webp" srcset="/assets/img/lineup-dark-800.webp 800w, /assets/img/lineup-dark-1200.webp 1200w, /assets/img/lineup-dark.webp 1600w" sizes="(max-width: 1130px) calc(100vw - 50px), 1080px" width="1600" height="1000" loading="lazy" alt="" />
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lineups">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Game rosters</span>
+          <h2>From the roster to the bench sheet in minutes.</h2>
+          <p>No more lineup on the back of a practice plan. Build it once, adjust it as players are sick or called up, and print it on your way out the door.</p>
+        </div>
+
+        <div class="feature reveal">
+          <div class="feature-copy">
+            <span class="tag"><span class="ic">🏒</span> Drag-and-drop lines</span>
+            <h3>Every line, pair and unit in one view.</h3>
+            <p>Bench Book pulls your players from the roster, with their numbers, positions and shooting sides. Drag them onto lines, or tap a player and then a slot on a tablet.</p>
+            <ul class="ticks">
+              <li>Two to four forward lines and two to four D pairs</li>
+              <li>Starting and backup goalies, plus extras</li>
+              <li>Power-play and penalty-kill units</li>
+              <li>Affiliate players marked AP, and players not dressed listed on the printout</li>
+            </ul>
+          </div>
+          <div class="feature-shot">
+            <div class="frame light-frame">
+              <div class="frame-bar"><i></i><i></i><i></i><span>Game roster</span></div>
+              <img class="only-light" src="/assets/img/lineup.webp" srcset="/assets/img/lineup-800.webp 800w, /assets/img/lineup-1200.webp 1200w, /assets/img/lineup.webp 1600w" sizes="(max-width: 900px) calc(100vw - 50px), 620px" width="1600" height="1000" loading="lazy" alt="Bench Book game roster with forward lines, defence pairs, goalies and special teams" />
+              <img class="only-dark" src="/assets/img/lineup-dark.webp" srcset="/assets/img/lineup-dark-800.webp 800w, /assets/img/lineup-dark-1200.webp 1200w, /assets/img/lineup-dark.webp 1600w" sizes="(max-width: 900px) calc(100vw - 50px), 620px" width="1600" height="1000" loading="lazy" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <div class="feature flip reveal">
+          <div class="feature-copy">
+            <span class="tag"><span class="ic">📅</span> Linked to your schedule</span>
+            <h3>The game details fill themselves in.</h3>
+            <p>Start a game roster from a game on your schedule and the opponent, date, time, rink and home or away are filled in for you. Record the score after the final buzzer and your season record updates.</p>
+            <ul class="ticks">
+              <li>Follow your league’s calendar link and games arrive on their own</li>
+              <li>Duplicate last game’s lineup onto the next one</li>
+              <li>See the game roster and practice plan attached to each event</li>
+            </ul>
+          </div>
+          <div class="feature-shot">
+            <div class="frame light-frame">
+              <div class="frame-bar"><i></i><i></i><i></i><span>Season schedule</span></div>
+              <img src="/assets/img/schedule.webp" srcset="/assets/img/schedule-800.webp 800w, /assets/img/schedule-1200.webp 1200w, /assets/img/schedule.webp 1600w" sizes="(max-width: 900px) calc(100vw - 50px), 620px" width="1600" height="730" loading="lazy" alt="Bench Book season schedule with games, practices and a tournament, results and linked game rosters" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">Game day</span>
+          <h2>Built for the bench.</h2>
+          <p>Everything you need between the dressing room and the final buzzer.</p>
+        </div>
+        <div class="cards reveal">
+          <div class="card"><div class="ic">🖨️</div><h3>Bench-ready printout</h3><p>A clean sheet with every line, pair, goalie and special-teams unit, plus who’s not dressed. One tap before puck drop.</p></div>
+          <div class="card"><div class="ic">🤝</div><h3>Your staff, in sync</h3><p>Assistant coaches see changes right away. View-only staff, like a team manager, can see the lineup without changing it.</p></div>
+          <div class="card"><div class="ic">📊</div><h3>Game stats and shots</h3><p>A statistician can import the game sheet or enter it by hand, and track shots and saves from a phone during the game.</p></div>
+          <div class="card"><div class="ic">📶</div><h3>Rink Wi-Fi drops?</h3><p>Keep working. Changes sync as soon as you’re back online.</p></div>
+          <div class="card"><div class="ic">✨</div><h3>AI line suggestions</h3><p>With the optional AI add-on, get balanced lines from your players’ skills, following your own instructions.</p></div>
+          <div class="card"><div class="ic">🔁</div><h3>Every season kept</h3><p>Last season’s game rosters stay exactly as they were when you start a new one.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="guide">
+      <div class="wrap">
+        <article class="guide reveal">
+          <span class="kicker">Coaching guide</span>
+          <h2>Tips for building hockey lines in minor hockey</h2>
+          <p>There’s no single right way to set lines, but a few habits make games fairer for players and easier for coaches.</p>
+          <ul class="ticks">
+            <li><strong>Decide what the lines are for.</strong> At younger ages, balanced lines and equal ice time matter most. As players get older, you may build lines around roles, like a checking line or a scoring line.</li>
+            <li><strong>Mix strengths on each line.</strong> Pair a strong skater with a good passer, and spread your best scorers so every line can create chances.</li>
+            <li><strong>Keep defence pairs complementary.</strong> A left shot and a right shot on each pair makes breakouts and passing easier. Pair a steady, defensive player with one who likes to join the rush.</li>
+            <li><strong>Plan special teams ahead.</strong> Pick power-play and penalty-kill units before the game so changes are quick when the penalty is called, and share those minutes around.</li>
+            <li><strong>Plan for absences.</strong> Know who moves up when a player is sick or a goalie can’t make it. Affiliate players can fill gaps.</li>
+            <li><strong>Tell players their line before the game.</strong> Kids play better when they know their role. A printed bench sheet on the dressing-room wall helps.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="tight-top">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">FAQ</span>
+          <h2>Lineup builder questions</h2>
+        </div>
+        <div class="faq">
+          <details><summary>How many lines can I set up?</summary><p>Two to four forward lines and two to four defence pairs, plus goalies, extras, and power-play and penalty-kill units. Players not dressed are listed on the printout.</p></details>
+          <details><summary>Does it work on a tablet or phone at the rink?</summary><p>Yes. Drag players into place on a laptop, or tap a player and then a slot on a tablet or phone. Bench Book keeps working if the rink Wi-Fi drops and syncs when you’re back online.</p></details>
+          <details><summary>Can I reuse a lineup for the next game?</summary><p>Yes. Duplicate a game roster onto the next game and change only what’s different.</p></details>
+          <details><summary>Does it know my schedule?</summary><p>Yes. A new game roster asks which game it’s for and fills in the opponent, date, time, rink and home or away. If the game moves, the roster follows it. You can also follow your league’s calendar link (any webcal or .ics link, like GameSheet’s), so games come in and stay up to date on their own.</p></details>
+          <details><summary>What about affiliate players?</summary><p>Mark a player as an affiliate (AP) and they’re listed separately on the roster. You can dress them in a game roster, and they’re marked AP on the printout.</p></details>
+          <details><summary>Can AI suggest my lines?</summary><p>With the optional AI add-on, Bench Book suggests balanced lines from your players’ skills and follows your instructions, like keeping a pair together or splitting your top scorers. You always make the final call.</p></details>
+          <details><summary>How much does it cost?</summary><p>A free 30-day trial with no card needed, then $5 CAD a month or $57 CAD a year, covering every team you run and your whole coaching staff.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="tight-top">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="kicker">More of Bench Book</span><h2>One app for the whole season.</h2></div>
+        <div class="cards reveal">
+          <a class="card related-card" href="/hockey-practice-planner.html"><div class="ic">⏱️</div><h3>Hockey practice planner <span aria-hidden="true">→</span></h3><p>Timed practices built from your own drills, with 25 starter drills and 8 ready-made plans.</p></a>
+          <a class="card related-card" href="/associations.html"><div class="ic">🏟️</div><h3>For associations <span aria-hidden="true">→</span></h3><p>One payment a season covers every team, with a dashboard for every player and report.</p></a>
+          <a class="card related-card" href="/#features"><div class="ic">📈</div><h3>Progress reports and more <span aria-hidden="true">→</span></h3><p>Player progress reports, roster, schedule, team polls and everything else in Bench Book.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap reveal">
+      <div class="cta">
+        <img src="/assets/logo-mark.svg" alt="" width="64" height="64" />
+        <h2>Set your lines for the next game.</h2>
+        <p>Free for 30 days, then $5 CAD a month for every team you run and your whole staff.</p>
+        <div class="hero-cta"><a class="btn lg primary" href="https://app.benchbook.ca/">Start your free trial</a></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="logo" href="/"><img src="/assets/logo-mark.svg" alt="" width="36" height="36" /><span class="wordmark">Bench<b>Book</b></span></a>
+        <small>Hockey coaching, sorted. © <span data-year>2026</span> Bench Book</small>
+      </div>
+      <nav aria-label="Footer">
+        <a href="/#features">Features</a>
+        <a href="/hockey-practice-planner.html">Practice planner</a>
+        <a href="/hockey-lineup-builder.html">Lineup builder</a>
+        <a href="/associations.html">For associations</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="mailto:hello@benchbook.ca">Contact</a>
+        <a href="https://app.benchbook.ca/">Sign in</a>
+        <button class="btn sm" type="button" data-theme-toggle><span data-theme-label>Dark mode</span></button>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/site.js" defer></script>
+</body>
+</html>
