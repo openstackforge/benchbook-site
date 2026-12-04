@@ -7,6 +7,9 @@ Plain HTML and CSS with no build step, so it's fast and cheap to host. It uses t
 | Path | What it is |
 |---|---|
 | `index.html` | Home page: hero, features, coaching staff, AI add-on, pricing, security, FAQ |
+| `hockey-practice-planner.html` | Landing page: practice planner, drill board, starter library, CoachThem/IHS import, a 60-minute practice guide, FAQ |
+| `hockey-lineup-builder.html` | Landing page: game rosters and lines, schedule link, game day, a line-building guide, FAQ |
+| `associations.html` | Landing page for minor hockey associations: how it works, dashboard, season pricing, FAQ |
 | `privacy.html` | Privacy summary. Have it reviewed before launch. |
 | `404.html` | Not-found page |
 | `assets/styles.css` | All styles, with light and dark colour tokens at the top |
@@ -33,7 +36,7 @@ Every push to `main` redeploys the site.
 
 ## Editing
 
-- **Copy:** edit `index.html` directly. Prices appear in the AI section, the pricing cards, the FAQ and the JSON-LD block in `<head>`.
+- **Copy:** edit the HTML directly. Prices appear on the home page (AI section, pricing cards, FAQ and the JSON-LD block in `<head>`) and on the three landing pages (FAQ, and the association tiers on `associations.html`). Each landing page's FAQ is repeated in its JSON-LD (`FAQPage`) block: change both.
 - **Screenshots:** replace the files in `assets/img/` with images of the same name, 1600px wide, and regenerate the `-800` and `-1200` copies (the page picks the right size per screen).
 - **SEO:** the title, description and JSON-LD block in `index.html`'s `<head>` are what search engines show. Update `<lastmod>` in `sitemap.xml` when a page changes.
 - **Contact email:** `hello@benchbook.ca` is used in the footer and on the privacy page.
