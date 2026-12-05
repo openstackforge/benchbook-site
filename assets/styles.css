@@ -88,7 +88,7 @@ p { margin: 0; }
 .site-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid transparent; transition: border-color 0.2s; }
 .site-header .wrap { display: flex; align-items: center; gap: 20px; height: 68px; }
 .site-nav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
-.site-nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 0.95rem; padding: 8px 12px; border-radius: 10px; }
+.site-nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 0.95rem; padding: 8px 12px; border-radius: 10px; white-space: nowrap; }
 .site-nav a:hover { color: var(--ink); background: var(--soft); }
 .header-cta { display: flex; gap: 8px; align-items: center; }
 .icon-btn { width: 40px; height: 40px; display: inline-grid; place-items: center; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
@@ -399,3 +399,5 @@ a.related-card h3 span { color: var(--brand); }
 .band .more-link { color: #5ee6ff; }
 .cta p a { color: #fff; }
 .assoc-head .hero-cta { justify-content: flex-end; flex-wrap: nowrap; } @media (max-width: 760px) { .assoc-head .hero-cta { justify-content: flex-start; flex-wrap: wrap; } }
+.cards-gap { margin-top: 20px; }
+html, body { overflow-x: clip; }

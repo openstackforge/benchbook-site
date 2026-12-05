@@ -6,7 +6,7 @@ Plain HTML and CSS with no build step, so it's fast and cheap to host. It uses t
 
 | Path | What it is |
 |---|---|
-| `index.html` | Home page: hero, features, coaching staff, AI add-on, pricing, security, FAQ |
+| `index.html` | Home page: hero, features (board, practices, reports, schedule, game stats, budget, equipment, seasons, polls), staff roles, integrations, AI add-on, pricing, security, FAQ |
 | `hockey-practice-planner.html` | Landing page: practice planner, drill board, starter library, CoachThem/IHS import, a 60-minute practice guide, FAQ |
 | `hockey-lineup-builder.html` | Landing page: game rosters and lines, schedule link, game day, a line-building guide, FAQ |
 | `associations.html` | Landing page for minor hockey associations: how it works, dashboard, season pricing, FAQ |
